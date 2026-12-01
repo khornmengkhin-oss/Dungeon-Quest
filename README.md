@@ -61,22 +61,6 @@ Each member owns one part of the program. The follow-up tasks below give each pe
 
 Keep changes small and within the assigned class where practical. If a fix touches another member's area, discuss it first and make the shared change in a small, clearly described commit.
 
-## GitHub collaboration and commit plan
-
-Repository: [khornmengkhin-oss/Dungeon-Quest](https://github.com/khornmengkhin-oss/Dungeon-Quest).
-
-The initial snapshot should be recorded on the date it is actually published. It does not recreate undocumented past contributions. Every later commit should be made by the member who performs that work, using that member's GitHub account and current commit date.
-
-Before committing, each member should accept their repository invitation, clone the project, and set their own Git identity. Use an email verified on their account, or the account's GitHub-provided `noreply` address:
-
-```sh
-git clone https://github.com/khornmengkhin-oss/Dungeon-Quest.git
-cd Dungeon-Quest
-git config user.name "Your name"
-git config user.email "YOUR_VERIFIED_GITHUB_EMAIL"
-git config user.name
-git config user.email
-```
 
 GitHub's guides explain [setting your Git username](https://docs.github.com/en/get-started/git-basics/setting-your-username-in-git) and [setting your commit email](https://docs.github.com/en/account-and-profile/how-tos/email-preferences/setting-your-commit-email-address). Use your own GitHub account for authentication. Do not share credentials, set another person's name or email, or override commit dates. Keep your computer clock correct; normal commits use its current time. GitHub associates a commit with an account when its email matches an address on that account.
 
