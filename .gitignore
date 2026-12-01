@@ -1,0 +1,11 @@
+# Java compiler output
+*.class
+
+# IntelliJ IDEA project files
+.idea/
+*.iml
+
+# Common build output
+out/
+build/
+target/
